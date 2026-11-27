@@ -1,0 +1,6 @@
+{
+  "name": "ATELIER VÉLOUR — Nail Artistry & Spa",
+  "description": "Upscale boutique nail studio in SoHo, New York and Austin, Texas specializing in Russian dry manicures, sculpted Aprés Gel-X, Japanese soft gel artistry, and hospital-grade sterilization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

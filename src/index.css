@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@theme {
+  --color-porcelain: #FAF8F5;
+  --color-travertine: #F2EDE7;
+  --color-espresso: #181512;
+  --color-espresso-muted: #5C544D;
+  --color-champagne: #B8926A;
+  --color-champagne-deep: #96724D;
+  --color-roseclay: #C9A99B;
+  --color-hairline: rgba(24, 21, 18, 0.09);
+
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--color-porcelain);
+    color: var(--color-espresso);
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, .font-editorial {
+    font-family: var(--font-serif);
+  }
+
+  button:not(:disabled),
+  [role="button"] {
+    cursor: pointer;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+/* Subtle custom scrollbar for drawers and horizontal date strips */
+.editorial-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.editorial-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.editorial-scroll::-webkit-scrollbar-thumb {
+  background: rgba(24, 21, 18, 0.14);
+  border-radius: 999px;
+}
+
+.editorial-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(24, 21, 18, 0.28);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
